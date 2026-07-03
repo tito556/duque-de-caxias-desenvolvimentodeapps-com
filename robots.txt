@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duque-de-caxias.desenvolvimentodeapps.com/sitemap.xml
